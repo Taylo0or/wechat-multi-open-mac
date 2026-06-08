@@ -1,0 +1,5 @@
+# 编译产物（每次 build 重新生成，并会自动安装到 /Applications）
+build/
+
+# macOS
+.DS_Store
