@@ -1,5 +1,8 @@
 # 编译产物（每次 build 重新生成，并会自动安装到 /Applications）
 build/
 
+# 打包产物（DMG 走 GitHub Release 分发，不入库）
+dist/
+
 # macOS
 .DS_Store

@@ -5,6 +5,22 @@
 
 ![截图](docs/screenshot.png)
 
+## 下载安装
+
+直接下载 DMG → 打开 → 把「微信多开」拖到「应用程序」即可：
+
+### 👉 [前往 Releases 下载最新版](https://github.com/Taylo0or/wechat-multi-open-mac/releases/latest)
+
+> 适用于 Apple Silicon（arm64）、macOS 13+，需已从微信官网安装原版微信。
+
+**首次打开（重要）**：本 App 未做 Apple 付费公证，从网上下载后系统会拦截。
+请在「应用程序」里 **右键点击「微信多开」→ 打开**，弹窗里再点「打开」即可。
+若提示「已损坏 / 无法验证」，在「终端」执行下面一行后再打开：
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/微信多开.app"
+```
+
 ## 原理
 
 微信 4.x 在**应用内部**按 Bundle ID 实现了单实例锁 —— `open -n` 或直接 exec 都会被
